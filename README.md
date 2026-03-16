@@ -90,7 +90,3 @@ http://localhost:3000
 4. The agent decides which tool should process the request
 5. The tool executes the logic and returns structured data
 6. The response is displayed in the UI
-
-## Notes
-
-This project is a prototype built to demonstrate how an AI‑assisted CRM system could be structured. The focus is on showing the interaction between the frontend, backend, and AI agent rather than building a full production system.
